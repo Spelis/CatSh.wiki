@@ -1,3 +1,3 @@
 Welcome to the CatSh wiki!
 
-# Table of contents:
+[Syntax](https://github.com/Spelis/CatSh/wiki/Syntax)
