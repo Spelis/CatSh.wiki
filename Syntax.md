@@ -79,7 +79,7 @@ DURATION (float)
 ### control_repeat
 TIMES (integer)
 ### control_forever
-no arguments
+SPECIAL.BLOCK (integer)
 ### control_if & control_if_else & control_wait_until & control_repeat_until
 CONDITION (boolean)
 ### control_stop
